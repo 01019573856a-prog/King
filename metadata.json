@@ -1,0 +1,6 @@
+{
+  "name": "الكينج",
+  "description": "تطبيق الكينج لتحميل الفيديوهات والصور والصوتيات وحالات واتساب من جميع المنصات والمواقع.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">الكينج</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_browser">المتصفح</string>
+    <string name="nav_whatsapp">حالات واتساب</string>
+    <string name="nav_downloads">التنزيلات</string>
+    <string name="notif_channel_downloads">التنزيلات الجارية</string>
+    <string name="notif_channel_downloads_desc">إشعارات متابعة تقدم تحميل الفيديوهات والصوتيات</string>
+    <string name="notif_channel_completed">اكتمال التحميل</string>
+    <string name="notif_channel_completed_desc">تنبيهات عند انتهاء تنزيل الملفات بنجاح</string>
+</resources>
